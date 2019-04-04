@@ -82,3 +82,6 @@ Importing other decks to the game selectable at the room creation view.
 Adda page where players can add custom white or black cards to a pool.
 The pool will be visible to every player where they can vote(like or dislike) them.
 Each month the top X amount of cards are placed in the Montly Extension Pack which can be added to any new room.
+
+## EX06 - Blank cards
+A játék elején kiadunk minden játékosnak X üres lapot, amire saját ötleteket írnak és ezek is bekerülnek a szoba paklijába.
