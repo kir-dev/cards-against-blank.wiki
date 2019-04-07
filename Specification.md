@@ -4,11 +4,11 @@ Our goal is to create an online version of the famous Cards Against Humanity tab
 # Functional Requirements
 ## FR01 - Landing page
 The app must have a landing page, containing the following:
-	- a short description of the game
-	- a way to navigate to the room creation page
-	- a way to join any public room
-	- a way to enter any private room where the player joined already
-	- reference to the original game
+- a short description of the game
+- a way to navigate to the room creation page
+- a way to join any public room
+- a way to enter any private room where the player joined already
+- reference to the original game
 
 ## FR02 - Room creation
 The app must have a way to create new rooms
