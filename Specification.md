@@ -12,11 +12,11 @@ The app must have a landing page, containing the following:
 
 ## FR02 - Room creation
 The app must have a way to create new rooms
-Set it's name.
-Set how many white cards are dealt to the players
-Set it's publicity.
-	- public will be listed on landing page
-	- unlisted can only be accessed by having it's url
+- set it's name.
+- set how many white cards are dealt to the players
+- set it's publicity.
+  - public will be listed on landing page
+  - unlisted can only be accessed by having it's url
 
 ## FR03 - Joining a room
 You can enter a room by selecting it on the landing page or navigation to it's url from your browser.
